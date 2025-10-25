@@ -88,7 +88,7 @@ function Landing() {
 
   return (
     <div>
-      <div className='d-flex align-items-center justify-content-center'>
+      <div className='d-flex align-items-center justify-content-center mt-5 p-5'>
         <input className='p-2 rounded' type="text" placeholder='search project here..' />
 
       </div>
@@ -145,9 +145,11 @@ function Landing() {
            <tr>
             <th>si.no</th>
             <th>Name</th>
-            <th>Class</th>
-            <th>Rollno</th>
-            <th>Admno</th>
+            <th>Email</th>
+            <th>position</th>
+            <th>department</th>
+            <th>salary</th>
+
           </tr>
          </thead>
          <tbody>
